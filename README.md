@@ -1,5 +1,7 @@
 # R0-Ki (한바퀴) — AI 순찰 로봇 관제 플랫폼
 
+<img src="./docs/images/readme/roki-main.jpg" alt="R0-Ki 프로젝트 대표 이미지" width="720" />
+
 아파트 단지를 자율 순찰하는 로봇과, 관리자가 실시간으로 관제·대응하는 웹 플랫폼입니다.
 
 로봇이 LiDAR·카메라로 단지를 돌며 이상 상황을 탐지하면, 관제 화면·알림·통계 인사이트로 이어집니다. Frontend / Backend / IoT(Robot) / AI 네 파트가 하나의 운영 루프로 연결됩니다.
